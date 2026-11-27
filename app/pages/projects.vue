@@ -50,7 +50,7 @@
 }
 
 .eyebrow {
-  color: #8b5cf6;
+  color: #8B5CF6;
   font-weight: 700;
   letter-spacing: 3px;
 }
@@ -77,13 +77,13 @@ h2 {
 
 .card {
   background: #303139;
-  border: 1px solid #3b3c45;
+  border: 1px solid #3B3C45;
   border-radius: 16px;
   padding: 30px;
 }
 
 .card span {
-  color: #8b5cf6;
+  color: #8B5CF6;
   font-weight: 700;
 }
 

@@ -71,7 +71,7 @@
 
 .eyebrow,
 .section-label {
-  color: #7c5cfc;
+  color: #8B5CF6;
   font-weight: 700;
   letter-spacing: 2px;
   font-size: 0.8rem;
@@ -84,12 +84,12 @@ h1 {
 }
 
 h1 span {
-  color: #7c5cfc;
+  color: #8B5CF6;
 }
 
 .intro {
   max-width: 650px;
-  color: #a7adb8;
+  color: #A7ADB8;
   font-size: 1.15rem;
   line-height: 1.7;
 }
@@ -107,13 +107,13 @@ h1 span {
 }
 
 .primary {
-  background: #7c5cfc;
-  color: white;
+  background: #8B5CF6;
+  color: #E3E0D1;
 }
 
 .secondary {
   border: 1px solid #444;
-  color: white;
+  color: #E3E0D1;
 }
 
 .interests {
@@ -133,12 +133,12 @@ h1 span {
 }
 
 .card {
-  background: #181b21;
-  border: 1px solid #292d35;
+  background: #303139;
+  border: 1px solid #3B3C45;
   border-radius: 14px;
   padding: 30px;
   text-decoration: none;
-  color: white;
+  color: #E3E0D1;
   transition: transform 0.2s;
 }
 
@@ -147,7 +147,7 @@ h1 span {
 }
 
 .card span {
-  color: #7c5cfc;
+  color: #8B5CF6;
   font-weight: 700;
 }
 
@@ -156,7 +156,7 @@ h1 span {
 }
 
 .card p {
-  color: #a7adb8;
+  color: #A7ADB8;
   line-height: 1.6;
 }
 

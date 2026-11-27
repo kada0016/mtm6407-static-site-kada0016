@@ -1,8 +1,7 @@
-```vue
 <template>
   <div class="site">
     <header class="navbar">
-      <NuxtLink to="/" class="logo">JISHNU.</NuxtLink>
+      <NuxtLink to="/" class="logo">KSJISHNUPRASAD</NuxtLink>
 
       <nav>
         <NuxtLink to="/">Home</NuxtLink>
@@ -19,7 +18,7 @@
     </main>
 
     <footer>
-      <p>© 2026 Jishnu. Built with Nuxt.</p>
+      <p>© 2026 KSJISHNUPRASAD Built with Nuxt.</p>
     </footer>
   </div>
 </template>
@@ -27,8 +26,8 @@
 <style scoped>
 .site {
   min-height: 100vh;
-  background: #0f1115;
-  color: white;
+  background: #0F1115;
+  color: #E3E0D1;
 }
 
 .navbar {
@@ -36,11 +35,11 @@
   justify-content: space-between;
   align-items: center;
   padding: 24px 6%;
-  border-bottom: 1px solid #292d35;
+  border-bottom: 1px solid #292D35;
 }
 
 .logo {
-  color: white;
+  color: #E3E0D1;
   text-decoration: none;
   font-size: 1.4rem;
   font-weight: 800;
@@ -53,12 +52,12 @@ nav {
 }
 
 nav a {
-  color: #a7adb8;
+  color: #A7ADB8;
   text-decoration: none;
 }
 
 nav a:hover {
-  color: white;
+  color: #E3E0D1;
 }
 
 main {
@@ -69,7 +68,7 @@ footer {
   text-align: center;
   padding: 30px;
   color: #777;
-  border-top: 1px solid #292d35;
+  border-top: 1px solid #292D35;
 }
 
 @media (max-width: 768px) {
@@ -84,4 +83,3 @@ footer {
   }
 }
 </style>
-```

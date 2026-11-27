@@ -20,18 +20,21 @@ definePageMeta({
 
     <div class="cards">
       <div class="card">
-        <h3>Naruto</h3>
+        <h3>One piece</h3>
         <p>
-          I enjoy Naruto because of its characters, friendships and
-          long-term character development.
+          One Piece is my favourite anime. I’ve caught up with the series
+          and I’m currently waiting for new episodes. I enjoy its huge world,
+          memorable characters, adventures, and the way the story continues
+          to build over time.
         </p>
       </div>
 
       <div class="card">
-        <h3>Death Note</h3>
+        <h3>Black Clover</h3>
         <p>
-          Death Note is interesting to me because of its psychological
-          storytelling and the conflict between its main characters.
+          Black Clover is another one of my favourites. I enjoy its action,
+          character development, and the journey of Asta as he works toward
+          becoming the Wizard King despite having no magic.
         </p>
       </div>
     </div>
@@ -46,7 +49,7 @@ definePageMeta({
 }
 
 .eyebrow {
-  color: #8b5cf6;
+  color: #8B5CF6;
   font-weight: 700;
   letter-spacing: 3px;
 }
@@ -73,7 +76,7 @@ h2 {
 
 .card {
   background: #303139;
-  border: 1px solid #3b3c45;
+  border: 1px solid #3B3C45;
   border-radius: 16px;
   padding: 30px;
 }

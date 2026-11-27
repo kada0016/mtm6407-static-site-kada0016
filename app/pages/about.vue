@@ -34,7 +34,7 @@
 }
 
 .eyebrow {
-  color: #8b5cf6;
+  color: #8B5CF6;
   font-weight: 700;
   letter-spacing: 3px;
 }
@@ -47,7 +47,7 @@ h1 {
 .intro {
   font-size: 1.3rem;
   line-height: 1.7;
-  color: #c5c5c5;
+  color: #C5C5C5;
 }
 
 .content {
@@ -60,6 +60,6 @@ h2 {
 
 p {
   line-height: 1.7;
-  color: #b8b8b8;
+  color: #B8B8B8;
 }
 </style>
